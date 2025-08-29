@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Exercise</title>
+    <style>
+        h2 {
+            text-align: center;
+            color: red;
+            font-family: Arial, sans-serif;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: auto;
+        }
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        /* Custom cell colors */
+        .blue {
+            background-color: #add8e6; /* light blue */
+        }
+        .green {
+            background-color: #90ee90; /* light green */
+        }
+        .red {
+            background-color: #ff9999; /* light red */
+        }
+        .yellow {
+            background-color: #ffffcc; /* light yellow */
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Time Table</h2>
+
+    <table>
+        <tr>
+            <th>Days/Time</th>
+            <th>08:00 - 10:00</th>
+            <th>10:00 - 12:00</th>
+            <th>13:00 - 15:00</th>
+            <th>15:00 - 17:00</th>
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td class="blue">WTD</td>
+            <td class="yellow" rowspan="5">Active Directory</td>
+            <td></td>
+            <td class="red">Python</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td class="green">Linux</td>
+            <td class="blue">WTD</td>
+            <td class="green">Linux</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td class="red">Python</td>
+            <td class="blue">WTD</td>
+            <td class="green">Linux</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td class="blue" rowspan="2">WTD</td>
+            <td class="green" colspan="2">Linux</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td class="blue">WTD</td>
+            <td class="green">Linux</td>
+        </tr>
+    </table>
+
+</body>
+</html>
