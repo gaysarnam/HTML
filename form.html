@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <div>
+        <form action="login.py" method="post" autocomplete="off">
+            <div>
+                <label for="email">username</label>
+                <input type="email" id="email" name="email">
+
+            </div>
+            <div>
+                <label for="password">password</label>
+                <input type="password" id="password" password="password">
+
+            </div>
+            <input type="submit" value="login">
+        </form>
+        <p>Gender:</p>
+        <form action="">
+            <div>
+                <input type="radio" id="male" value="Male" name="gender">
+                <label for="male">Male</label> <br>
+                <input type="radio" id="female" value="Female" name="gender">
+                <label for="female">Female</label>
+            </div>
+        </form>
+        <p>which vehicle do you have:</p>
+        <form action="">
+            <div>
+                <input type="checkbox" id="car" value="Bike" name="vehicle1">
+                <label for="car">Bike</label> <br>
+                <input type="checkbox" id="car" value="Car" name="vehicle">
+                <label for="car">Car</label>
+            </div>
+            <div>
+                <input type="image" src="\images\doreamon.webp" alt="submit" weidth="48" height="48"> 
+            </div>
+        </form>
+        <form action="">
+            <div>
+                <label for="course">select your course:</label>
+                <select name="courses" id="courses">
+                    <option value="CSN"> CSN</option>
+                    <option value="MA">MA</option>
+                    <option value="ECE">ECE</option>
+                    <option value="CS">CS</option>
+                </select>
+                
+            </div>
+        </form>
+        <form action="">
+            <div>
+                <textarea name="message" rows="10" cols="30">
+                i love playing football.
+                </textarea>
+            </div>
+        </form>
+
+    </div>
+</body>
+</html>
